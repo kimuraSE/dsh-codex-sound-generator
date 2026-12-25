@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Codex 音频生成",
+    "description": "在聊天中生成音效、纯音乐或朗读，并直接播放。使用您自己的 Codex CLI 的 Sound 插件和 ChatGPT 额度，无需 API 密钥。音频以 WAV 保存在 generated/audio/（可按需另存 MP3，需要 ffmpeg），之后还可以续写。需要已用 ChatGPT 登录的 Codex CLI 及其 Sound 插件。",
+    "detail": "docs/DETAIL.md"
+  }
+}

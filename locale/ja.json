@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Codex 音声生成",
+    "description": "効果音・歌なしの音楽・読み上げをチャットで頼み、その場で再生できます。自分の Codex CLI の Sound プラグインと ChatGPT の利用枠を使うため、APIキーは不要です。音声は generated/audio/ に WAV で保存し（頼めば MP3 も。ffmpeg が必要）、あとから続きも作れます。ChatGPT でログイン済みの Codex CLI と、Sound プラグインが必要です。",
+    "detail": "docs/DETAIL.ja.md"
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: codex-sound-generator
+      name: dsh-codex-sound-generator
+      config: {}

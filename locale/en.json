@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Codex Sound Generator",
+    "description": "Ask for a sound effect, instrumental music or narration in chat and play the result right there. Uses the Sound plugin of your own Codex CLI and your ChatGPT allowance; no API key is needed. Clips are saved as WAV (MP3 on request, with ffmpeg) under generated/audio/ and can be continued later. Requires Codex CLI logged in with ChatGPT and its Sound plugin.",
+    "detail": "docs/DETAIL.md"
+  }
+}

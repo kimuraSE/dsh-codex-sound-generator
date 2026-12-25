@@ -1,0 +1,48 @@
+{
+  "name": "dsh-codex-sound-generator",
+  "version": "0.1.0",
+  "description": "Create sound effects, music and speech in DeepSeek Harness chats with the Sound plugin of your own Codex CLI",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "config.js",
+    "client.js",
+    "src/",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "docs/DETAIL.ja.md",
+    "docs/preview.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "codex", "audio", "sound-effects", "text-to-speech", "music"],
+  "repository": { "type": "git", "url": "git+https://github.com/kimuraSE/dsh-codex-sound-generator.git" },
+  "homepage": "https://github.com/kimuraSE/dsh-codex-sound-generator#readme",
+  "bugs": { "url": "https://github.com/kimuraSE/dsh-codex-sound-generator/issues" },
+  "engines": { "node": ">=22", "dsh": "^0.3.0-rc.4" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true, "inject": ["slots", "locale"] }
+  },
+  "scripts": { "test": "node --test" },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": ">=3.18.5-rc.1 <4.0.0-0 || >=4.0.0-rc.1 <5.0.0-0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "~3.18.5",
+    "react": "^19.3.1",
+    "react-test-renderer": "^19.3.1",
+    "yaml": "^2.9.1"
+  }
+}
